@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+.env.*
+!.env.example
+
+# Generated images
+static/*.png
+static/*.jpg
+static/*.jpeg
+static/*.webp
+!static/.gitkeep
+
+# History file
+generation_history.json
+
+# Local application data and nested working copies
+.gradio/
+/text-to-image/
+/text-to-image-backup/
+
+# Model cache (optional - comment out if you want to cache models)
+.cache/
+models/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Sensitive data
+*.key
+*.pem
+secrets.txt
+
